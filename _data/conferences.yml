@@ -953,6 +953,20 @@
   end: 2026-06-25
   sub: ['HCI', 'DES']
 
+- title: IJCAI-AIArts
+  year: 2027
+  id: ijcai-aiarts27
+  full_name: IJCAI 2027 Special Track on AI, the Arts and Creativity
+  link: https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-arts-and-creativity/
+  deadline: 2027-01-11 23:59
+  timezone: UTC-12
+  place: Kyoto, Japan
+  date: August, 7-13, 2027
+  start: 2027-08-07
+  end: 2027-08-13
+  sub: ['AI', 'ART']
+  note: special track of IJCAI 2027
+
 - title: Ubicomp/ISWC (IMWUT Issue 1)
   year: 2023
   id: imwut23_1
