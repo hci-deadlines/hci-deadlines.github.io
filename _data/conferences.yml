@@ -214,6 +214,19 @@
   end: 2026-07-16
   sub: HCI
 
+- title: 'ACM Creativity & Cognition (C&C)'
+  year: 2027
+  id: cc27
+  link: https://www.cc.acm.org/2027/
+  deadline: '2027-02-25 23:59:59'
+  abstract_deadline: '2027-02-19 23:59:59'
+  timezone: UTC-12
+  place: Virtual
+  date: June, 13-16, 2027
+  start: 2027-06-13
+  end: 2027-06-16
+  sub: HCI
+
 - title: CHI
   year: 2023
   id: chi23
