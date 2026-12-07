@@ -338,6 +338,18 @@
   end: 2025-10-10
   sub: HCI
 
+- title: CHItaly
+  year: 2027
+  id: chitaly27
+  link: https://chitaly2027.unibs.it
+  deadline: '2027-04-09 23:59:59'
+  timezone: UTC-12
+  place: Brescia, Italy
+  date: September, 7-10, 2027
+  start: 2027-09-07
+  end: 2027-09-10
+  sub: HCI
+
 - title: CSCW
   year: 2023
   id: cscw23
