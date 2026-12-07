@@ -746,6 +746,19 @@
   date: TBD
   sub: HCI
 
+- title: FAccT
+  year: 2026
+  id: facct26
+  link: https://facctconference.org/2026/
+  deadline: '2026-01-13 23:59:59'
+  abstract_deadline: '2026-01-08 23:59:59'
+  timezone: UTC-12
+  place: Montréal, Canada
+  date: June, 25-28, 2026
+  start: 2026-06-25
+  end: 2026-06-28
+  sub: HCI
+
 - title: Graphics Interface (December round)
   year: 2025
   id: gi25dec
