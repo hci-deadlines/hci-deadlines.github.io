@@ -637,6 +637,19 @@
   end: 2026-07-03
   sub: HCI
 
+- title: EICS PACM (Round 3)
+  year: 2027
+  id: eics27_3
+  full_name: Symposium on Engineering Interactive Computing Systems
+  link: https://eics.acm.org/2027/
+  deadline: '2027-02-19 23:59:59'
+  timezone: UTC-12
+  place: Toulouse, France
+  date: June 21 - June 25, 2027
+  start: 2027-06-21
+  end: 2027-06-25
+  sub: HCI
+
 - title: evoMUSART
   year: 2027
   id: evomusart27
