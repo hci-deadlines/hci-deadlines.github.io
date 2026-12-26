@@ -35,6 +35,19 @@
   end: 2025-10-11
   sub: HCI
 
+- title: ACII
+  year: 2027
+  id: acii2027
+  link: https://acii-conf.net/2027/index.php/call-for-papers/
+  deadline: '2027-03-07 23:59:59'
+  abstract_deadline: '2027-03-01 23:59:59'
+  timezone: UTC-12
+  place: Dublin, Ireland
+  date: September, 1-4, 2027
+  start: 2027-09-01
+  end: 2027-09-04
+  sub: HCI
+
 - title: ACM Multimedia
   year: 2026
   id: acmmm26
@@ -184,6 +197,19 @@
   date: September, 20-23, 2026
   start: 2026-09-20
   end: 2026-09-23
+  sub: HCI
+
+- title: AutoUI
+  year: 2027
+  id: autoui27
+  link: https://www.auto-ui.org/27/authors/
+  deadline: '2027-04-08 23:59:59'
+  abstract_deadline: '2027-04-01 23:59:59'
+  timezone: UTC-12
+  place: Guangzhou, China
+  date: September, 20-23, 2027
+  start: 2027-09-20
+  end: 2027-09-23
   sub: HCI
 
 - title: 'ACM Creativity & Cognition (C&C)'
@@ -478,6 +504,20 @@
   date: July, 21–24, 2026
   start: 2026-07-21
   end: 2026-07-24
+  sub: HCI
+
+- title: CUI
+  year: 2027
+  id: cui27
+  full_name: Conversational User Interfaces
+  link: https://cui.acm.org/2027/
+  deadline: '2027-03-04 23:59:59'
+  abstract_deadline: '2027-02-25 23:59:59'
+  timezone: UTC-12
+  place: Swansea, Wales, United Kingdom
+  date: July, 26-28, 2027
+  start: 2027-07-26
+  end: 2027-07-28
   sub: HCI
 
 - title: DIS
@@ -990,6 +1030,18 @@
   end: 2026-07-4
   sub: HRI
 
+- title: ICSR
+  year: 2027
+  id: icsr27
+  link: https://icsr2027.org
+  deadline: '2027-02-15 23:59:59'
+  timezone: UTC-12
+  place: Potsdam, Germany
+  date: July, 25-28, 2027
+  start: 2027-07-25
+  end: 2027-07-28
+  sub: HRI
+
 - title: ACM IDC
   year: 2026
   id: idc26
@@ -1317,6 +1369,20 @@
   end: 2026-10-09
   sub: XR
 
+- title: ISMAR
+  year: 2027
+  id: ismar27
+  link: https://www.ieeeismar.net/2027/call-for-papers/
+  deadline: '2027-03-15 23:59:59'
+  abstract_deadline: '2027-03-08 23:59:59'
+  timezone: UTC-12
+  place: Kobe, Japan
+  date: October, 11-15, 2027
+  start: 2027-10-11
+  end: 2027-10-15
+  sub: XR
+  note: Tentative submission dates
+
 - title: ISS (February round)
   year: 2023
   id: iss23a
@@ -1534,6 +1600,19 @@
   end: 2026-09-03
   sub: HCI
 
+- title: MobileHCI
+  year: 2027
+  id: mobilehci27
+  link: https://mobilehci.acm.org/2027/
+  deadline: '2027-02-17 23:59:59'
+  abstract_deadline: '2027-02-10 23:59:59'
+  timezone: UTC-12
+  place: Limassol, Cyprus
+  date: September, 20-23, 2027
+  start: 2027-09-20
+  end: 2027-09-23
+  sub: HCI
+
 - title: NIME
   year: 2026
   id: nime26
@@ -1548,6 +1627,19 @@
   end: 2026-06-26
   sub: ['HCI', 'ART']
   note: NIME 2026 abstract deadline Feb 5, 2026 AoE.
+
+- title: NIME
+  year: 2027
+  id: nime27
+  link: https://www.nime2027.org/call/key-dates
+  deadline: '2027-01-31 23:59:59'
+  abstract_deadline: '2027-01-24 23:59:59'
+  timezone: UTC-12
+  place: Paris, France
+  date: June, 21-25, 2027
+  start: 2027-06-21
+  end: 2027-06-25
+  sub: ['HCI', 'ART']
 
 - title: NordiCHI
   year: 2026
@@ -1879,6 +1971,19 @@
   date: November, 9-13, 2026
   start: 2026-11-09
   end: 2026-11-13
+  sub: VIS
+
+- title: VIS
+  year: 2027
+  id: vis27
+  link: https://ieeevis.org/year/2027/info/call-participation/call-for-participation/
+  deadline: '2027-03-31 23:59:59'
+  abstract_deadline: '2027-03-21 23:59:59'
+  timezone: UTC-12
+  place: Chicago, Illinois, USA
+  date: November, 7-12, 2027
+  start: 2027-11-07
+  end: 2027-11-12
   sub: VIS
 
 - title: VL/HCC
